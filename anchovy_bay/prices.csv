@@ -1,0 +1,22 @@
+date,market_code,species_code,category_code,price,currency,measurement_unit
+2000-01-01,XAB01,ANE,Fresh - Whole,0.44,EUR,kg
+2000-01-01,XAB01,ANE,Live - Bait,0.67,EUR,kg
+2000-01-01,XAB01,ARA,Fresh - Whole,4.45,EUR,kg
+2000-01-01,XAB01,COD,Fresh - Whole,2.22,EUR,kg
+2000-01-01,XAB01,MAC,Fresh - Whole,0.89,EUR,kg
+2000-01-01,XAB01,WHG,Fresh - Whole,0.89,EUR,kg
+2000-01-01,XAB01,ZPX,Pelts and oil,1.33,EUR,kg
+2000-01-01,XAB02,ANE,Fresh - Whole,0.44,EUR,kg
+2000-01-01,XAB02,ANE,Live - Bait,0.67,EUR,kg
+2000-01-01,XAB02,ARA,Fresh - Whole,4.45,EUR,kg
+2000-01-01,XAB02,COD,Fresh - Whole,2.22,EUR,kg
+2000-01-01,XAB02,MAC,Fresh - Whole,0.89,EUR,kg
+2000-01-01,XAB02,WHG,Fresh - Whole,0.89,EUR,kg
+2000-01-01,XAB02,ZPX,Pelts and oil,1.33,EUR,kg
+2000-01-01,XAB03,ANE,Fresh - Whole,0.44,EUR,kg
+2000-01-01,XAB03,ANE,Live - Bait,0.67,EUR,kg
+2000-01-01,XAB03,ARA,Fresh - Whole,4.45,EUR,kg
+2000-01-01,XAB03,COD,Fresh - Whole,2.22,EUR,kg
+2000-01-01,XAB03,MAC,Fresh - Whole,0.89,EUR,kg
+2000-01-01,XAB03,WHG,Fresh - Whole,0.89,EUR,kg
+2000-01-01,XAB03,ZPX,Pelts and oil,1.33,EUR,kg
