@@ -16,7 +16,6 @@ Bait boats,profit_margin_min,0.1,Unsourced: post-calibration acceptable profit m
 Bait boats,season_months,1:12,"Unsourced: spring sealing season, other fleets year-round"
 Bait boats,set_hours,2,Unsourced: fixed duration of one gear operation
 Bait boats,speed_knots,8,Unsourced: representative steaming speed; no separate towing speed
-Bait boats,start_date,2000-01-01,Unsourced placeholder: January aligns seasonal months; year is a label
 Bait boats,trip_limit_hours,72,Unsourced: maximum duration of a multi-day trip
 Bait boats,trips_per_year,80,Unsourced: nominal trip cycle with allowance for lost days; sealers have two months
 Bait boats,trips_relative_tolerance,0.25,Unsourced: post-calibration trips must be within 25% of nominal
@@ -38,7 +37,6 @@ Sealers,profit_margin_min,0.1,Unsourced: post-calibration acceptable profit marg
 Sealers,season_months,"3,4","Unsourced: spring sealing season, other fleets year-round"
 Sealers,set_hours,6,Unsourced: fixed duration of one gear operation
 Sealers,speed_knots,9,Unsourced: representative steaming speed; no separate towing speed
-Sealers,start_date,2000-01-01,Unsourced placeholder: January aligns seasonal months; year is a label
 Sealers,trip_limit_hours,168,Unsourced: maximum duration of a multi-day trip
 Sealers,trips_per_year,7,Unsourced: nominal trip cycle with allowance for lost days; sealers have two months
 Sealers,trips_relative_tolerance,0.25,Unsourced: post-calibration trips must be within 25% of nominal
@@ -60,7 +58,6 @@ Seiners,profit_margin_min,0.1,Unsourced: post-calibration acceptable profit marg
 Seiners,season_months,1:12,"Unsourced: spring sealing season, other fleets year-round"
 Seiners,set_hours,2,Unsourced: fixed duration of one gear operation
 Seiners,speed_knots,10,Unsourced: representative steaming speed; no separate towing speed
-Seiners,start_date,2000-01-01,Unsourced placeholder: January aligns seasonal months; year is a label
 Seiners,trip_limit_hours,72,Unsourced: maximum duration of a multi-day trip
 Seiners,trips_per_year,80,Unsourced: nominal trip cycle with allowance for lost days; sealers have two months
 Seiners,trips_relative_tolerance,0.25,Unsourced: post-calibration trips must be within 25% of nominal
@@ -82,7 +79,6 @@ Shrimpers,profit_margin_min,0.1,Unsourced: post-calibration acceptable profit ma
 Shrimpers,season_months,1:12,"Unsourced: spring sealing season, other fleets year-round"
 Shrimpers,set_hours,3,Unsourced: fixed duration of one gear operation
 Shrimpers,speed_knots,9,Unsourced: representative steaming speed; no separate towing speed
-Shrimpers,start_date,2000-01-01,Unsourced placeholder: January aligns seasonal months; year is a label
 Shrimpers,trip_limit_hours,72,Unsourced: maximum duration of a multi-day trip
 Shrimpers,trips_per_year,80,Unsourced: nominal trip cycle with allowance for lost days; sealers have two months
 Shrimpers,trips_relative_tolerance,0.25,Unsourced: post-calibration trips must be within 25% of nominal
@@ -104,7 +100,6 @@ Trawlers,profit_margin_min,0.1,Unsourced: post-calibration acceptable profit mar
 Trawlers,season_months,1:12,"Unsourced: spring sealing season, other fleets year-round"
 Trawlers,set_hours,4,Unsourced: fixed duration of one gear operation
 Trawlers,speed_knots,10,Unsourced: representative steaming speed; no separate towing speed
-Trawlers,start_date,2000-01-01,Unsourced placeholder: January aligns seasonal months; year is a label
 Trawlers,trip_limit_hours,96,Unsourced: maximum duration of a multi-day trip
 Trawlers,trips_per_year,50,Unsourced: nominal trip cycle with allowance for lost days; sealers have two months
 Trawlers,trips_relative_tolerance,0.25,Unsourced: post-calibration trips must be within 25% of nominal
