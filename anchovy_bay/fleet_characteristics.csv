@@ -1,0 +1,6 @@
+gear_code,hold_capacity,hold_capacity_unit,cruising_speed,cruising_speed_unit,trip_limit_in_hours,set_duration_in_hours,time_in_port_in_hours,fishing_start_time,fishing_end_time,season_start,season_end
+LNB,5000,kg,8,kn,72,2,24,18:00,06:00,--01-01,--12-31
+MHI,5000,kg,9,kn,168,6,24,06:00,18:00,--03-01,--04-30
+OTB,20000,kg,10,kn,96,4,24,00:00,00:00,--01-01,--12-31
+PS,60000,kg,10,kn,72,2,24,18:00,06:00,--01-01,--12-31
+TBS,10000,kg,9,kn,72,3,24,00:00,00:00,--01-01,--12-31
