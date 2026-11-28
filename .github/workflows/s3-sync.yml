@@ -19,6 +19,19 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v7
 
+      - name: Check that every LOCAL_ONLY entry is a file
+        # A stale entry would otherwise fail silently: git lfs pull --exclude ignores a missing path
+        run: |
+          missing=0
+          IFS=, read -ra local_only <<< "${LOCAL_ONLY}"
+          for path in "${local_only[@]}"; do
+            if [ ! -f "${path}" ]; then
+              echo "::error::LOCAL_ONLY lists ${path}, which is not a file in the repository"
+              missing=1
+            fi
+          done
+          exit "${missing}"
+
       - name: Fetch the LFS files to sync
         # Without this, the LFS-tracked files are uploaded as pointer files
         run: git lfs pull --exclude="${LOCAL_ONLY}"
