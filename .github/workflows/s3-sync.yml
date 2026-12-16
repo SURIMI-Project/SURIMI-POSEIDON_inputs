@@ -50,17 +50,13 @@ jobs:
           aws configure set default.s3.multipart_chunksize 5GB
           aws configure set default.s3.max_concurrent_requests 1
 
-          local_only_excludes=()
+          # Without the local-only files in the checkout, --delete removes them from the bucket too
           IFS=, read -ra local_only <<< "${LOCAL_ONLY}"
-          for path in "${local_only[@]}"; do
-            local_only_excludes+=(--exclude "${path}")
-          done
+          rm -- "${local_only[@]}"
 
-          # --delete leaves excluded files alone: one already in the bucket must be removed there
           aws s3 sync . "s3://${AWS_S3_BUCKET}/${AWS_S3_PREFIX}/" \
             --endpoint-url "${AWS_S3_ENDPOINT}" \
             --region "${AWS_REGION}" \
             --delete \
             --exclude ".git/*" \
-            --exclude ".github/*" \
-            "${local_only_excludes[@]}"
+            --exclude ".github/*"
