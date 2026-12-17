@@ -10,10 +10,9 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      # Read only by local runs and calibration, never by the deployed service (the controller
-      # sends biomass and prices, and Anchovy Bay is not served yet), so they are neither
-      # downloaded from LFS nor synced
-      LOCAL_ONLY: "northwestern_med/biomass_grids.nc,northwestern_med/prices.csv,northwestern_med/target_landings.csv,anchovy_bay/species.csv,anchovy_bay/ports.csv,anchovy_bay/bathymetry_grid.asc,anchovy_bay/bathymetry_grid.asc.aux.xml,anchovy_bay/bathymetry_grid.prj,anchovy_bay/exclusion_grid.asc,anchovy_bay/exclusion_grid.asc.aux.xml,anchovy_bay/exclusion_grid.prj,anchovy_bay/fleet_characteristics.csv,anchovy_bay/fleet_costs.csv,anchovy_bay/fleet_register.csv,anchovy_bay/catchabilities.csv,anchovy_bay/prices.csv,anchovy_bay/biomass_grids.nc,anchovy_bay/target_landings.csv,anchovy_bay/habitat_grids.nc,anchovy_bay/fishing_habitat_restrictions.csv"
+      # The controller sends biomass and prices. Target landings are read during
+      # calibration, and the Anchovy Bay writer embeds catchabilities in the scenario YAML.
+      LOCAL_ONLY: "northwestern_med/biomass_grids.nc,northwestern_med/prices.csv,northwestern_med/target_landings.csv,anchovy_bay/catchabilities.csv,anchovy_bay/prices.csv,anchovy_bay/biomass_grids.nc,anchovy_bay/target_landings.csv"
 
     steps:
       - name: Checkout repo
